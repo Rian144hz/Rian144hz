@@ -8,19 +8,17 @@ Right now I'm relearning C++ and data structures to get ready for Unreal.
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="236"><a href="https://pegezin.itch.io/underclock"><img src="./imgs/projects/underclock.gif" alt="Underclock gameplay: the diver swims past the underwater data center" width="220"></a></td>
-    <td>
-      <b>Underclock</b><br><br>
-      A diving and management game set in a fictional underwater data center at the bottom of Brazil's São Francisco River. Scrape invasive golden mussels, free animals trapped in lost nets and choose between computing power and the river's health.<br><br>
-      Built in Unity by a team of four IFBA students. I worked on game design, programming and coordination, and voiced mission control.<br><br>
-      🏆 1st place, IFBA Call 17/2026<br>
-      🎮 Finalist, Arena Games at CONNEPI 2026<br><br>
-      <a href="https://pegezin.itch.io/underclock"><img src="./imgs/projects/play-itch.svg" alt="Play on itch.io" width="270" height="45"></a>
-    </td>
-  </tr>
-</table>
+<a href="https://pegezin.itch.io/underclock"><img src="./imgs/projects/underclock-gameplay.gif" alt="Underclock gameplay: diving, cutting a net, scraping golden mussels and the terminal" width="720"></a>
+
+### Underclock
+
+Dive into a data center at the bottom of Brazil's São Francisco River: scrape invasive golden mussels, free animals trapped in lost nets and balance computing power against the river's health.
+
+🏆 **1st place**, IFBA Call 17/2026 &nbsp;·&nbsp; 🎮 **Finalist**, Arena Games at CONNEPI 2026
+
+Built in Unity by a team of four IFBA students. My part: game design, programming, coordination and the voice of mission control.
+
+<a href="https://pegezin.itch.io/underclock"><img src="./imgs/projects/play-itch.svg" alt="Play on itch.io" width="196" height="44"></a>
 
 - [**learncppagain**](https://github.com/Rian144hz/learncppagain): relearning C++ from the ground up.
 
