@@ -32,6 +32,14 @@ Right now I'm relearning C++ and data structures to get ready for Unreal.
 **Also using**<br>
 <img src="https://skillicons.dev/icons?i=cs,unity,blender&theme=dark" alt="C#, Unity, Blender">
 
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rian144hz/Rian144hz/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rian144hz/Rian144hz/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Rian144hz/Rian144hz/output/pacman-contribution-graph.svg">
+</picture>
+
 ## Find me
 
 <a href="https://www.linkedin.com/in/matheus-souza7/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" title="LinkedIn" width="48" height="48"></a> <a href="https://www.instagram.com/rian144hz/"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" title="Instagram" width="48" height="48"></a> <a href="https://www.tiktok.com/@rian144hz"><img src="./imgs/icons/tiktok.svg" alt="TikTok" title="TikTok" width="48" height="48"></a>
