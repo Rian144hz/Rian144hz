@@ -1,21 +1,12 @@
 <p align="center"><img src="./imgs/banner.svg" alt="RIAN: gameplay programmer, C++ and Unreal" width="768"></p>
 
-```text
- .-----------------------------------------------------------------------------.
- | (x) (-) (+)                     ~/about.txt                                 |
- |-----------------------------------------------------------------------------|
- |                                                                             |
- | Computer Science student at IFBA, Campus Paulo Afonso (Bahia, Brazil).      |
- | Aspiring gameplay programmer: C++, Unreal Engine (Blueprints) and game AI.  |
- | I want to build NPCs that make game worlds feel alive.                      |
- |                                                                             |
- | Right now: relearning C++ and data structures, getting ready for Unreal.    |
- | -@Rian144hz                                                                 |
- |                                                                             |
- '-----------------------------------------------------------------------------'
-```
+## About me
 
-<p><img src="./imgs/headings/projects.svg" alt="01 Projects" width="222" height="51"></p>
+Computer Science student at IFBA, Campus Paulo Afonso (Bahia, Brazil), and aspiring **gameplay programmer**.
+I'm focused on **C++**, **Unreal Engine (Blueprints)** and **game AI**: I want to build NPCs that make game worlds feel alive.
+Right now I'm relearning C++ and data structures to get ready for Unreal.
+
+## Projects
 
 <table>
   <tr>
@@ -33,34 +24,14 @@
 
 - [**learncppagain**](https://github.com/Rian144hz/learncppagain): relearning C++ from the ground up.
 
-<p><img src="./imgs/headings/focus.svg" alt="02 Focus" width="168" height="51"></p>
+## Stack
 
-<p>
-  <img src="./imgs/icons/lang-cpp.svg" alt="C++" title="C++" width="60" height="60"
-  ><img src="./imgs/icons/lang-unreal.svg" alt="Unreal Engine (Blueprints)" title="Unreal Engine (Blueprints)" width="60" height="60">
-</p>
+**Focus**<br>
+<img src="https://skillicons.dev/icons?i=cpp,unreal&theme=dark" alt="C++, Unreal Engine">
 
-<p><img src="./imgs/headings/also.svg" alt="03 Also using" width="243" height="51"></p>
+**Also using**<br>
+<img src="https://skillicons.dev/icons?i=cs,unity,blender&theme=dark" alt="C#, Unity, Blender">
 
-<p>
-  <img src="./imgs/icons/lang-csharp.svg" alt="C#" title="C#" width="60" height="60"
-  ><img src="./imgs/icons/lang-unity.svg" alt="Unity" title="Unity" width="60" height="60"
-  ><img src="./imgs/icons/lang-godot.svg" alt="Godot" title="Godot" width="60" height="60"
-  ><img src="./imgs/icons/lang-blender.svg" alt="Blender" title="Blender" width="60" height="60">
-</p>
+## Find me
 
-<p><img src="./imgs/headings/social.svg" alt="04 Social media" width="273" height="51"></p>
-
-<p>
-  <a href="https://www.linkedin.com/in/matheus-souza7/"><img src="./imgs/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="60" height="60"></a
-  ><a href="https://www.instagram.com/rian144hz/"><img src="./imgs/icons/instagram.svg" alt="Instagram" title="Instagram" width="60" height="60"></a
-  ><a href="https://www.tiktok.com/@rian144hz"><img src="./imgs/icons/tiktok.svg" alt="TikTok" title="TikTok" width="60" height="60"></a>
-</p>
-
-```text
- rian144hz@github ~ % exit
- logout
- Saving session...completed.
-
- [Process completed]▌
-```
+<a href="https://www.linkedin.com/in/matheus-souza7/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" title="LinkedIn" width="48" height="48"></a> <a href="https://www.instagram.com/rian144hz/"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" title="Instagram" width="48" height="48"></a> <a href="https://www.tiktok.com/@rian144hz"><img src="./imgs/icons/tiktok.svg" alt="TikTok" title="TikTok" width="48" height="48"></a>
