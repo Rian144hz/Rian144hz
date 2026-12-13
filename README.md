@@ -14,7 +14,8 @@ Right now I'm relearning C++ and data structures to get ready for Unreal.
 
 Dive into a data center at the bottom of Brazil's São Francisco River: scrape invasive golden mussels, free animals trapped in lost nets and balance computing power against the river's health.
 
-🏆 **1st place**, IFBA Call 17/2026 &nbsp;·&nbsp; 🎮 **Finalist**, Arena Games at CONNEPI 2026
+🏆 **4 awards at Arena Games, CONNEPI 2026:** game design & gameplay, audio & music, narrative & worldbuilding, creativity & originality<br>
+🥇 **1st place**, IFBA Call 17/2026
 
 Built in Unity by a team of four IFBA students. My part: game design, programming, coordination and the voice of mission control.
 
